@@ -1,0 +1,4 @@
+node_modules
+sessions
+frontend/node_modules
+.env
